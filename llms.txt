@@ -1,0 +1,24 @@
+# Visit Tirreno Reggino
+
+> Destinazione turistica di 36 comuni del Basso Tirreno Reggino (Calabria). Payoff: Il Sud in verticale. Sei itinerari misurati per 274,8 km. Portale dimostrativo del piano «Il Sud Verticale».
+
+## Itinerari
+- [La costa del pescespada](https://tirrenoreggino.example/itinerari/la-costa-del-pescespada/): 55 km, 1h 18min, 2 giorni. Lo Stretto, la feluca, il torrone IGP e la Varia di Palmi in 55 chilometri di costa. Quattro tappe su sei hanno una stazione ferroviaria.
+- [La Magna Grecia perduta](https://tirrenoreggino.example/itinerari/la-magna-grecia-perduta/): 32 km, 51min, 1-2 giorni. Dai Tauriani di Palmi al Parco archeologico di Mella: la chora greca risale dalla costa all'entroterra in 32 chilometri.
+- [Le cascate](https://tirrenoreggino.example/itinerari/le-cascate/): 46 km, 1h 04min, 1 giorno. Dalla Piana al geosito UNESCO delle cascate di Molochio e alla porta del Montalto. È l'unico itinerario interamente dentro l'Area interna SNAI.
+- [La soglia del Gallico](https://tirrenoreggino.example/itinerari/la-soglia-del-gallico/): 80,8 km, 2h 16min, 2 giorni. Dal porto di Villa San Giovanni a Gambarie, 1.310 metri, in 30 chilometri e 46 minuti. L'itinerario di progetto aggiunge la Vallata del Gallico e si fa in due giorni.
+- [I borghi della pietra](https://tirrenoreggino.example/itinerari/i-borghi-della-pietra/): 20 km, 35min, 1 giorno. Venti chilometri nel cuore della Piana: il castello di San Giorgio Morgeto, il Duomo di Polistena, lo stocco di Cittanova e la filiera visitabile più densa del sistema.
+- [Le parole e le radici](https://tirrenoreggino.example/itinerari/le-parole-e-le-radici/): 41 km, 58min, 2 giorni. Le Terme di Galatro, su sorgente documentata dal 1882, e il Dante in dialetto di Laureana: l'itinerario di chi torna e di chi viene per curarsi.
+
+## Pacchetti
+- [Il Sud in verticale · Il weekend](https://tirrenoreggino.example/pacchetti/il-sud-in-verticale-il-weekend/): 3 notti, 280-380 € a persona (indicativo), stato attivabile.
+- [Stretto Meeting](https://tirrenoreggino.example/pacchetti/stretto-meeting/): 2-3 notti, 240-350 € a persona a notte, gruppo (indicativo), stato condizionato.
+- [Aspromonte dichiarato](https://tirrenoreggino.example/pacchetti/aspromonte-dichiarato/): 5-7 notti, 480-650 € a persona (indicativo), stato condizionato.
+- [Le parole e le radici · Il ritorno](https://tirrenoreggino.example/pacchetti/le-parole-e-le-radici-il-ritorno/): 7-14 notti, 700-1.400 € a persona (indicativo), stato sospeso.
+- [La Magna Grecia in classe](https://tirrenoreggino.example/pacchetti/la-magna-grecia-in-classe/): 1 giorno (o 1 notte), 25-40 € a studente (indicativo), stato sospeso.
+
+## Info
+- [Come arrivare](https://tirrenoreggino.example/info/come-arrivare/)
+- [Quando andare](https://tirrenoreggino.example/info/quando-andare/)
+- [Osservatorio](https://tirrenoreggino.example/osservatorio/)
+- [Stato aperture](https://tirrenoreggino.example/stato-aperture/)
